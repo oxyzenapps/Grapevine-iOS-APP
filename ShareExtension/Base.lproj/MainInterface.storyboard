@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="pWs-Lg-S0t">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Share View Controller-->
+        <scene sceneID="dsd-BE-vEs">
+            <objects>
+                <viewController id="TiD-3j-NdD" customClass="ShareViewController" customModule="ShareExtension" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" id="IKQ-uK-fH7">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="cell" rowHeight="86" id="7Za-pT-7TZ" customClass="ShareImageCollectionCell" customModule="ShareExtension" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="44.5" width="414" height="86"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="7Za-pT-7TZ" id="K3f-py-ljA">
+                                    <rect key="frame" x="0.0" y="0.0" width="385.5" height="86"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="doc" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="lJm-AH-uKC">
+                                            <rect key="frame" x="15" y="10" width="50" height="66"/>
+                                            <color key="tintColor" systemColor="secondaryLabelColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" secondItem="lJm-AH-uKC" secondAttribute="height" multiplier="1:1" id="5VB-eS-ho8"/>
+                                                <constraint firstAttribute="width" constant="50" id="Uij-JK-kpt"/>
+                                            </constraints>
+                                        </imageView>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Keynote presentation" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2u4-0X-rsc">
+                                            <rect key="frame" x="75" y="10" width="305.5" height="26.5"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Presentation.key" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gGZ-am-ebq">
+                                            <rect key="frame" x="75" y="36.5" width="305.5" height="18"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                            <color key="textColor" systemColor="secondaryLabelColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstItem="gGZ-am-ebq" firstAttribute="leading" secondItem="2u4-0X-rsc" secondAttribute="leading" id="5T7-jG-Xu8"/>
+                                        <constraint firstItem="gGZ-am-ebq" firstAttribute="trailing" secondItem="2u4-0X-rsc" secondAttribute="trailing" id="7y4-mS-ast"/>
+                                        <constraint firstItem="lJm-AH-uKC" firstAttribute="leading" secondItem="K3f-py-ljA" secondAttribute="leading" constant="15" id="Nlj-qu-Qff"/>
+                                        <constraint firstAttribute="trailing" secondItem="2u4-0X-rsc" secondAttribute="trailing" constant="5" id="WQL-Wh-w4h"/>
+                                        <constraint firstItem="gGZ-am-ebq" firstAttribute="top" secondItem="2u4-0X-rsc" secondAttribute="bottom" id="Xbh-2Z-X8h"/>
+                                        <constraint firstItem="lJm-AH-uKC" firstAttribute="top" secondItem="K3f-py-ljA" secondAttribute="top" constant="10" id="qqu-wJ-MjI"/>
+                                        <constraint firstAttribute="bottom" secondItem="lJm-AH-uKC" secondAttribute="bottom" constant="10" id="skM-br-zIA"/>
+                                        <constraint firstItem="2u4-0X-rsc" firstAttribute="leading" secondItem="lJm-AH-uKC" secondAttribute="trailing" constant="10" id="xNW-AC-nLj"/>
+                                        <constraint firstItem="2u4-0X-rsc" firstAttribute="top" secondItem="lJm-AH-uKC" secondAttribute="top" id="y8w-qD-QWB"/>
+                                    </constraints>
+                                </tableViewCellContentView>
+                                <connections>
+                                    <outlet property="subtitleLabel" destination="gGZ-am-ebq" id="UwT-6k-to7"/>
+                                    <outlet property="thumbnailImageView" destination="lJm-AH-uKC" id="N6X-1U-pHc"/>
+                                    <outlet property="titleLabel" destination="2u4-0X-rsc" id="48J-u6-RVL"/>
+                                </connections>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="TiD-3j-NdD" id="Ii0-dA-rjJ"/>
+                            <outlet property="delegate" destination="TiD-3j-NdD" id="cLw-Ed-fgE"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" id="2fO-ki-ecC">
+                        <barButtonItem key="leftBarButtonItem" systemItem="cancel" id="bOx-fU-xga">
+                            <connections>
+                                <action selector="cancelAction:" destination="TiD-3j-NdD" id="Jak-0C-Q6v"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" title="Share to Grapevine" id="bjO-Xs-V3G">
+                            <connections>
+                                <action selector="nextAction:" destination="TiD-3j-NdD" id="ewc-i2-y6D"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="coA-8A-dvM" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1079.2" y="138.98050974512745"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="bCF-0o-9X4">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="pWs-Lg-S0t" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="zfK-Yd-3tB">
+                        <rect key="frame" x="0.0" y="44" width="414" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="TiD-3j-NdD" kind="relationship" relationship="rootViewController" id="2fC-LW-ASp"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="B4l-SZ-b0K" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="140" y="138.98050974512745"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="doc" catalog="system" width="115" height="128"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

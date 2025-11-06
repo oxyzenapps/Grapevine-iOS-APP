@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "facebook-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/facebook/facebook-ios-sdk",
+      "state" : {
+        "branch" : "main",
+        "revision" : "85f4ddf7a315678ff368d87ee652452f38448096"
+      }
+    },
+    {
+      "identity" : "swiftlisttreedatasource",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/dzmitry-antonenka/SwiftListTreeDataSource",
+      "state" : {
+        "revision" : "9221577bc19f0874c7a66dc93c58f42cef36dd81",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 2
+}
